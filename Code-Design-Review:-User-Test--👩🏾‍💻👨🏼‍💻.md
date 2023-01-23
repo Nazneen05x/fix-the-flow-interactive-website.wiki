@@ -8,4 +8,32 @@ Voordat we begonnen met de User test moesten we eerst taken en scenario's schrij
 
 ![image](https://user-images.githubusercontent.com/112861261/214137558-8851f639-e504-4dcd-b6e8-3909c999bf33.png)
 
+## User Test 👩🏾‍💻👨🏼‍💻
 
+We hebben vier studenten onze website laten testen. 
+
+* Youssra
+* Badr 
+* Tim
+* Jalal
+* Maika
+
+## Conclusie ✅
+
+De tweede scenario's ging goed, iedereen snapte die en kon het vinden. De eerste en derde scenario's ging niet zo goed, het was niet duidelijk genoeg. 
+
+### Scenario test 1 (Door Youssra):
+
+![image](https://user-images.githubusercontent.com/112861261/214142821-675110b2-6cb6-42fb-af1b-8f8400e8bddc.png)
+
+### Scenario test 2 (Door Badr en Tim):
+
+![image](https://user-images.githubusercontent.com/112861261/214143246-a63bbaea-0d79-42b0-8449-72ee18223e6a.png)
+
+### Scenario test 3 (Door Jalal):
+
+![image](https://user-images.githubusercontent.com/112861261/214143423-5963450c-1815-46d7-afa2-48800acb2351.png)
+
+### Scenario test 4 (Door Maika):
+
+![image](https://user-images.githubusercontent.com/112861261/214143551-62690d00-d45f-40b7-81bc-131ecbe35909.png)
