@@ -11,3 +11,4 @@ Ik vond het moeilijk om mijzelf in te delen in een categorie, want ik had een Wi
 
 
 ## Issues (feedback) 🗣️
+
