@@ -44,6 +44,4 @@ Ik heb de Code/Design-Review (User Interaction) gedaan met Amber (squad c) en Sa
 
 > Bekijk hier de issues: https://github.com/Nazneen05x/fix-the-flow-interactive-website/issues
 
-![image](https://user-images.githubusercontent.com/112861261/214122430-72b2a906-d5d7-4ff2-b79f-bfa6045e890f.png)
-
-
+![image](https://user-images.githubusercontent.com/112861261/214122820-0c39ce2d-ee02-4c2f-b689-7d96dd5e1e58.png)
