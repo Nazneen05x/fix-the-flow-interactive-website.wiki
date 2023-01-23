@@ -20,5 +20,11 @@ Ik vond het moeilijk om mijzelf in te delen in een categorie, want ik had een Wi
 ![image](https://user-images.githubusercontent.com/112861261/214053317-d1dbe857-843b-46c5-ba31-d2cb5a88c1ad.png)
 
 ## User Interaction 🖥️
+### User Interaction voor feedback:
+![image](https://user-images.githubusercontent.com/112861261/214110566-80486062-32f1-4c98-8032-793c895b05a1.png)
+
+### User Interaction na feedback:
+![image](https://user-images.githubusercontent.com/112861261/214110692-1e1c41f3-2532-45e0-93e4-a6009c205608.png)
+
 ## Issues (feedback) 🗣️
 
