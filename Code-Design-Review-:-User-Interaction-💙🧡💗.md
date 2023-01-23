@@ -1,5 +1,5 @@
 
-Vrijdag 9 december 2022, hadden we een Code/Design-review (User Interaction). Voordat we begonnen werden we ingedeeld met het behulp van post-its.
+Vrijdag 9 december 2022, hadden we een Code/Design-Review (User Interaction). Voordat we begonnen werden we ingedeeld met het behulp van post-its.
 
 **Er waren drie categorieën:**
 
@@ -31,4 +31,19 @@ Ik vond het moeilijk om mijzelf in te delen in een categorie, want ik had een Wi
 ![image](https://user-images.githubusercontent.com/112861261/214110692-1e1c41f3-2532-45e0-93e4-a6009c205608.png)
 
 ## Issues (feedback) 🗣️
+
+Ik heb de Code/Design-Review (User Interaction) gedaan met Amber (squad c) en Sanne (squad a).
+
+### Wireflow 💻
+
+> Bekijk hier de issues:https://github.com/Nazneen05x/fix-the-flow-wireflow/issues
+
+![image](https://user-images.githubusercontent.com/112861261/214121839-33453f05-3695-4a6a-9456-a105658632eb.png)
+
+### User Interaction 🖥️
+
+> Bekijk hier de issues: https://github.com/Nazneen05x/fix-the-flow-interactive-website/issues
+
+![image](https://user-images.githubusercontent.com/112861261/214122430-72b2a906-d5d7-4ff2-b79f-bfa6045e890f.png)
+
 
