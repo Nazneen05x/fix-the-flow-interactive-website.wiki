@@ -1,4 +1,6 @@
-Vrijdag 16 december 2022, heb ik samen mijn mijn teamgenoot Maaike een **Code/Design-Review: User Test** gedaan. Na de **Code Design Review: User Interaction**, ben ik verder gegaan met teamgenoot Maaike. Maaike was in gesprek met sqaud leader Joost en Sauri over onze user story's. Maaike had mij geroepen om meer duidelijkheid te krijgen over de user story's. Na ons gesprek met sqaud leader Joost, hebben Maaike en ik een schets gemaakt over de user storys voor duidelijkheid. Na het schetsen hebben we besloten om samen te werken aan de user storys.
+Vrijdag 16 december 2022, heb ik samen mijn mijn teamgenoot Maaike een **Code/Design-Review: User Test** gedaan. Na de **Code Design Review: User Interaction**, ben ik verder gegaan met teamgenoot Maaike. Maaike was in gesprek met sqaud leader Joost en Sauri over onze user story's. Maaike had mij geroepen om meer duidelijkheid te krijgen over de user story's. Na ons gesprek met sqaud leader Joost, hebben Maaike en ik een schets gemaakt over de user storys voor duidelijkheid. Na het schetsen hebben we besloten om samen te werken aan de user storys. We hebben een aparte repositorie gemaakt voor onze website.
+
+> Bekijk hier de gezamenlijke repositorie: https://github.com/Maaike0904/Maaike-Nazneen---Vini-Mini-agenda
 
 ## Taken en scenario's 🗒️
 
@@ -37,3 +39,10 @@ De tweede scenario's ging goed, iedereen snapte die en kon het vinden. De eerste
 ### Scenario test 4 (Door Maika):
 
 ![image](https://user-images.githubusercontent.com/112861261/214143551-62690d00-d45f-40b7-81bc-131ecbe35909.png)
+
+## Issues (feedback) 🗣️
+
+Bekijk hier onze Isseus die we hebben geschreven: https://github.com/Maaike0904/Maaike-Nazneen---Vini-Mini-agenda/issues
+
+![image](https://user-images.githubusercontent.com/112861261/214145331-f1c57854-b3ef-4659-af16-24431c59e304.png)
+
